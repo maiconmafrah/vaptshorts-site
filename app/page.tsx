@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 const sections = [
   { id: "privacidade", label: "Privacidade" },
   { id: "termos", label: "Termos de uso" },
